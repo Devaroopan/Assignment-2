@@ -88,12 +88,4 @@ The project uses a Product Dataset containing the following attributes:
 - Conditional Formatting
 - Data Preparation
 
-## Conclusion
 
-This project provided hands-on experience in using Microsoft Excel for data cleaning and transformation. It helped develop practical skills in identifying data quality issues, handling missing information, standardizing datasets, and preparing structured data for analysis.
-
----
-
-**Project Type:** Data Analytics – Excel Assignment 2  
-**Level:** Beginner  
-**Tool:** Microsoft Excel
